@@ -1,0 +1,45 @@
+{
+  "name": "speakup-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A mock-interview coach built on ElevenLabs and Claude: join a video call with an AI interviewer, get a report card on how you spoke, hear a better version of your weakest answer.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ishan7390/speakup-coach.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "build": "vite build",
+    "start": "vite build && tsx server/index.ts --built",
+    "setup": "tsx scripts/setup.ts",
+    "report": "tsx scripts/report-card.ts",
+    "seed:demo": "tsx scripts/seed-demo.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@elevenlabs/client": "^1.44.0",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/kalam": "^5.3.1",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
